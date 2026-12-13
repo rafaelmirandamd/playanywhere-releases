@@ -1,37 +1,24 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plugins>
-<cachechk>202612131040</cachechk>
+<cachechk>202612131152</cachechk>
 <item>
     <name>PlayANYWHERE</name>
     <internalName>PlayANYWHERE</internalName>
-    <changeLog><![CDATA[- APK: abas Filmes e Docs voltam a funcionar; atualizacao do app baixa e instala pelo proprio app; release.sh publica versao para o App Center do QNAP
-- APK toca HEVC 10 bits e afins sem hardware: FFmpeg de video embutido (NextLib) e conversao automatica
-- APK: afastamento ajustavel das bordas (Ajustes), padrao 48 dp no modo carro; vale em todas as telas e no player
-- APK: tocar no episodio abre a descricao (so a miniatura toca); download pausado/falho/em andamento mostra botao para continuar ou tentar de novo
-- Web: ao apagar um item volta para a serie (episodio/temporada) ou para a biblioteca dele (filme/serie), nao para a pagina do apagado
-- Player da TV no mesmo estilo do app: botoes redondos (-10, play/pausa amarelo, +30), barra fina com bolinha e tempo restante
-- Download de temporada so pergunta conversao quando precisa; login do APK pelo link; downloads agrupados; PIN numerico; player redesenhado
-- Galeria: cada poster e baixado uma vez, reduzido a miniatura de 240 px e guardado em disco; lista da galeria tambem em disco (7 dias)
-- Ao abrir o app (web, Android e TV) sempre mostra o seletor de perfil quando a conta tem varios perfis
-- Galeria de icones mais rapida: listas do TMDb em paralelo, galeria e miniaturas pre-carregadas na subida do servidor e guardadas em disco
-- Nome do perfil sob o icone (web, Android, TV); TV: item de Documentarios no menu e foco inicial no primeiro cartao
-- Galeria de icones: primeiro nome do titulo em letra pequena embaixo de cada poster (web, Android e TV)
-- Trocar so o icone do perfil nao pede a senha da conta (web e Android)
-- Web: avisa quando a senha da conta nao foi digitada ao salvar/apagar perfil
-- Galeria: desenhos agora sao longas de Disney, Pixar, DreamWorks, Illumination e Ghibli]]></changeLog>
+    <changeLog><![CDATA[- App do iPhone: navegar, assistir e baixar para ver offline; release.sh gera o .ipa e publica a fonte do SideStore
+- release.sh: inicializa o repositorio de releases quando esta vazio]]></changeLog>
     <category>PlayANYWHERE</category>
     <type>Multimedia</type>
     <icon80>https://raw.githubusercontent.com/rafaelmirandamd/playanywhere-releases/main/icons/PlayANYWHERE_80.gif</icon80>
     <icon100>https://raw.githubusercontent.com/rafaelmirandamd/playanywhere-releases/main/icons/PlayANYWHERE_80.gif</icon100>
     <description><![CDATA[Servidor de midia pessoal: filmes e series, com Sonarr e Bazarr.]]></description>
     <fwVersion>5.0.0</fwVersion>
-    <version>2.9.1</version>
+    <version>2.9.2</version>
     <platform>
         <platformID>TS-NASX86</platformID>
-        <location>https://github.com/rafaelmirandamd/playanywhere-releases/releases/download/v2.9.1/PlayANYWHERE_2.9.1_x86_64.qpkg</location>
+        <location>https://github.com/rafaelmirandamd/playanywhere-releases/releases/download/v2.9.2/PlayANYWHERE_2.9.2_x86_64.qpkg</location>
         <signature></signature>
     </platform>
-    <publishedDate>2026-12-13 10:40:31</publishedDate>
+    <publishedDate>2026-12-13 11:52:32</publishedDate>
     <maintainer>PlayANYWHERE</maintainer>
     <developer>PlayANYWHERE</developer>
     <language>Portuguese</language>
