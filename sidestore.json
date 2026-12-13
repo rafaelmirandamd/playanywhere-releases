@@ -16,12 +16,12 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "2.9.3",
-          "buildVersion": "29953015",
+          "version": "2.9.4",
+          "buildVersion": "29953052",
           "date": "2026-12-13",
-          "localizedDescription": "- iPhone: downloads ficam no app Arquivos com nome legivel e legenda ao lado (tocam no VLC se o app expirar); README com instalacao pelo iloader",
-          "downloadURL": "https://github.com/rafaelmirandamd/playanywhere-releases/releases/download/v2.9.3/PlayANYWHERE.ipa",
-          "size": 1112953,
+          "localizedDescription": "- iPhone: player com o motor do VLC (MKV, HEVC 10 bits, AC3/DTS, ASS) e download do arquivo original",
+          "downloadURL": "https://github.com/rafaelmirandamd/playanywhere-releases/releases/download/v2.9.4/PlayANYWHERE.ipa",
+          "size": 17412572,
           "minOSVersion": "17.0"
         }
       ],
