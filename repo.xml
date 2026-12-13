@@ -1,24 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plugins>
-<cachechk>202612131656</cachechk>
+<cachechk>202612131738</cachechk>
 <item>
     <name>PlayANYWHERE</name>
     <internalName>PlayANYWHERE</internalName>
-    <changeLog><![CDATA[- go.mod: golang.org/x/sys passa a dependencia direta (ACL das pastas)
-- Biblioteca: reconhece arquivos e pastas renomeados, legendas com outro nome e herda permissoes da pasta]]></changeLog>
+    <changeLog><![CDATA[- Legendas: idioma detectado pelo texto e arquivo renomeado para Video.<idioma>.srt]]></changeLog>
     <category>PlayANYWHERE</category>
     <type>Multimedia</type>
     <icon80>https://raw.githubusercontent.com/rafaelmirandamd/playanywhere-releases/main/icons/PlayANYWHERE_80.gif</icon80>
     <icon100>https://raw.githubusercontent.com/rafaelmirandamd/playanywhere-releases/main/icons/PlayANYWHERE_80.gif</icon100>
     <description><![CDATA[Servidor de midia pessoal: filmes e series, com Sonarr e Bazarr.]]></description>
     <fwVersion>5.0.0</fwVersion>
-    <version>2.9.5</version>
+    <version>2.9.6</version>
     <platform>
         <platformID>TS-NASX86</platformID>
-        <location>https://github.com/rafaelmirandamd/playanywhere-releases/releases/download/v2.9.5/PlayANYWHERE_2.9.5_x86_64.qpkg</location>
+        <location>https://github.com/rafaelmirandamd/playanywhere-releases/releases/download/v2.9.6/PlayANYWHERE_2.9.6_x86_64.qpkg</location>
         <signature></signature>
     </platform>
-    <publishedDate>2026-12-13 16:56:07</publishedDate>
+    <publishedDate>2026-12-13 17:38:22</publishedDate>
     <maintainer>PlayANYWHERE</maintainer>
     <developer>PlayANYWHERE</developer>
     <language>Portuguese</language>
