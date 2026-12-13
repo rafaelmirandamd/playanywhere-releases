@@ -16,11 +16,11 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "2.9.5",
-          "buildVersion": "29953195",
+          "version": "2.9.6",
+          "buildVersion": "29953237",
           "date": "2026-12-13",
-          "localizedDescription": "- go.mod: golang.org/x/sys passa a dependencia direta (ACL das pastas)\n- Biblioteca: reconhece arquivos e pastas renomeados, legendas com outro nome e herda permissoes da pasta",
-          "downloadURL": "https://github.com/rafaelmirandamd/playanywhere-releases/releases/download/v2.9.5/PlayANYWHERE.ipa",
+          "localizedDescription": "- Legendas: idioma detectado pelo texto e arquivo renomeado para Video.<idioma>.srt",
+          "downloadURL": "https://github.com/rafaelmirandamd/playanywhere-releases/releases/download/v2.9.6/PlayANYWHERE.ipa",
           "size": 17412572,
           "minOSVersion": "17.0"
         }
