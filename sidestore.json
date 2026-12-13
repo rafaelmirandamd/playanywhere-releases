@@ -16,11 +16,11 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "2.9.10",
-          "buildVersion": "29953289",
+          "version": "2.9.11",
+          "buildVersion": "29953392",
           "date": "2026-12-13",
-          "localizedDescription": "- Web: HEVC 10 bits toca (converte quando o navegador nao decodifica) e remux marca hvc1",
-          "downloadURL": "https://github.com/rafaelmirandamd/playanywhere-releases/releases/download/v2.9.10/PlayANYWHERE.ipa",
+          "localizedDescription": "- Legendas: fontes SubDL e SubSource, nova busca automatica e preenchimento do acervo",
+          "downloadURL": "https://github.com/rafaelmirandamd/playanywhere-releases/releases/download/v2.9.11/PlayANYWHERE.ipa",
           "size": 17412574,
           "minOSVersion": "17.0"
         }
