@@ -16,12 +16,12 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "2.9.9",
-          "buildVersion": "29953285",
+          "version": "2.9.10",
+          "buildVersion": "29953289",
           "date": "2026-12-13",
-          "localizedDescription": "- Biblioteca: devolve pastas e arquivos ao usuario do NAS (dono da biblioteca)",
-          "downloadURL": "https://github.com/rafaelmirandamd/playanywhere-releases/releases/download/v2.9.9/PlayANYWHERE.ipa",
-          "size": 17412571,
+          "localizedDescription": "- Web: HEVC 10 bits toca (converte quando o navegador nao decodifica) e remux marca hvc1",
+          "downloadURL": "https://github.com/rafaelmirandamd/playanywhere-releases/releases/download/v2.9.10/PlayANYWHERE.ipa",
+          "size": 17412574,
           "minOSVersion": "17.0"
         }
       ],
