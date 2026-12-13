@@ -1,0 +1,37 @@
+{
+  "name": "PlayANYWHERE",
+  "identifier": "com.playanywhere.source",
+  "subtitle": "Seus filmes e séries, em qualquer lugar.",
+  "iconURL": "https://raw.githubusercontent.com/rafaelmirandamd/playanywhere-releases/main/icons/ios-512.png",
+  "tintColor": "#F0B020",
+  "apps": [
+    {
+      "name": "PlayANYWHERE",
+      "bundleIdentifier": "com.playanywhere.ios",
+      "developerName": "PlayANYWHERE",
+      "subtitle": "Assista online ou baixe para ver sem internet.",
+      "localizedDescription": "App do servidor de mídia PlayANYWHERE: filmes e séries da sua casa, com downloads para assistir offline.",
+      "iconURL": "https://raw.githubusercontent.com/rafaelmirandamd/playanywhere-releases/main/icons/ios-512.png",
+      "tintColor": "#F0B020",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "2.9.2",
+          "buildVersion": "29952891",
+          "date": "2026-12-13",
+          "localizedDescription": "- App do iPhone: navegar, assistir e baixar para ver offline; release.sh gera o .ipa e publica a fonte do SideStore\n- release.sh: inicializa o repositorio de releases quando esta vazio",
+          "downloadURL": "https://github.com/rafaelmirandamd/playanywhere-releases/releases/download/v2.9.2/PlayANYWHERE.ipa",
+          "size": 1110032,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Para encontrar e conectar ao seu servidor PlayANYWHERE na rede da casa."
+        }
+      }
+    }
+  ],
+  "news": []
+}
