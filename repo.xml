@@ -1,24 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plugins>
-<cachechk>202612131152</cachechk>
+<cachechk>202612131355</cachechk>
 <item>
     <name>PlayANYWHERE</name>
     <internalName>PlayANYWHERE</internalName>
-    <changeLog><![CDATA[- App do iPhone: navegar, assistir e baixar para ver offline; release.sh gera o .ipa e publica a fonte do SideStore
-- release.sh: inicializa o repositorio de releases quando esta vazio]]></changeLog>
+    <changeLog><![CDATA[- iPhone: downloads ficam no app Arquivos com nome legivel e legenda ao lado (tocam no VLC se o app expirar); README com instalacao pelo iloader]]></changeLog>
     <category>PlayANYWHERE</category>
     <type>Multimedia</type>
     <icon80>https://raw.githubusercontent.com/rafaelmirandamd/playanywhere-releases/main/icons/PlayANYWHERE_80.gif</icon80>
     <icon100>https://raw.githubusercontent.com/rafaelmirandamd/playanywhere-releases/main/icons/PlayANYWHERE_80.gif</icon100>
     <description><![CDATA[Servidor de midia pessoal: filmes e series, com Sonarr e Bazarr.]]></description>
     <fwVersion>5.0.0</fwVersion>
-    <version>2.9.2</version>
+    <version>2.9.3</version>
     <platform>
         <platformID>TS-NASX86</platformID>
-        <location>https://github.com/rafaelmirandamd/playanywhere-releases/releases/download/v2.9.2/PlayANYWHERE_2.9.2_x86_64.qpkg</location>
+        <location>https://github.com/rafaelmirandamd/playanywhere-releases/releases/download/v2.9.3/PlayANYWHERE_2.9.3_x86_64.qpkg</location>
         <signature></signature>
     </platform>
-    <publishedDate>2026-12-13 11:52:32</publishedDate>
+    <publishedDate>2026-12-13 13:55:53</publishedDate>
     <maintainer>PlayANYWHERE</maintainer>
     <developer>PlayANYWHERE</developer>
     <language>Portuguese</language>
