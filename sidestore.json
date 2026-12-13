@@ -16,12 +16,12 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "2.9.7",
-          "buildVersion": "29953271",
+          "version": "2.9.8",
+          "buildVersion": "29953275",
           "date": "2026-12-13",
-          "localizedDescription": "- Series: temporadas e episodios apagados do disco somem da lista na hora",
-          "downloadURL": "https://github.com/rafaelmirandamd/playanywhere-releases/releases/download/v2.9.7/PlayANYWHERE.ipa",
-          "size": 17412570,
+          "localizedDescription": "- Arquivo apagado do disco nunca perde o registro: reaparece com progresso quando voltar",
+          "downloadURL": "https://github.com/rafaelmirandamd/playanywhere-releases/releases/download/v2.9.8/PlayANYWHERE.ipa",
+          "size": 17412571,
           "minOSVersion": "17.0"
         }
       ],
