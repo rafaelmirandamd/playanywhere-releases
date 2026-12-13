@@ -16,12 +16,12 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "2.9.2",
-          "buildVersion": "29952891",
+          "version": "2.9.3",
+          "buildVersion": "29953015",
           "date": "2026-12-13",
-          "localizedDescription": "- App do iPhone: navegar, assistir e baixar para ver offline; release.sh gera o .ipa e publica a fonte do SideStore\n- release.sh: inicializa o repositorio de releases quando esta vazio",
-          "downloadURL": "https://github.com/rafaelmirandamd/playanywhere-releases/releases/download/v2.9.2/PlayANYWHERE.ipa",
-          "size": 1110032,
+          "localizedDescription": "- iPhone: downloads ficam no app Arquivos com nome legivel e legenda ao lado (tocam no VLC se o app expirar); README com instalacao pelo iloader",
+          "downloadURL": "https://github.com/rafaelmirandamd/playanywhere-releases/releases/download/v2.9.3/PlayANYWHERE.ipa",
+          "size": 1112953,
           "minOSVersion": "17.0"
         }
       ],
