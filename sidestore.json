@@ -16,11 +16,11 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "2.9.8",
-          "buildVersion": "29953275",
+          "version": "2.9.9",
+          "buildVersion": "29953285",
           "date": "2026-12-13",
-          "localizedDescription": "- Arquivo apagado do disco nunca perde o registro: reaparece com progresso quando voltar",
-          "downloadURL": "https://github.com/rafaelmirandamd/playanywhere-releases/releases/download/v2.9.8/PlayANYWHERE.ipa",
+          "localizedDescription": "- Biblioteca: devolve pastas e arquivos ao usuario do NAS (dono da biblioteca)",
+          "downloadURL": "https://github.com/rafaelmirandamd/playanywhere-releases/releases/download/v2.9.9/PlayANYWHERE.ipa",
           "size": 17412571,
           "minOSVersion": "17.0"
         }
