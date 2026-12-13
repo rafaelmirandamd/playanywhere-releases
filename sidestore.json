@@ -16,12 +16,12 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "2.9.6",
-          "buildVersion": "29953237",
+          "version": "2.9.7",
+          "buildVersion": "29953271",
           "date": "2026-12-13",
-          "localizedDescription": "- Legendas: idioma detectado pelo texto e arquivo renomeado para Video.<idioma>.srt",
-          "downloadURL": "https://github.com/rafaelmirandamd/playanywhere-releases/releases/download/v2.9.6/PlayANYWHERE.ipa",
-          "size": 17412572,
+          "localizedDescription": "- Series: temporadas e episodios apagados do disco somem da lista na hora",
+          "downloadURL": "https://github.com/rafaelmirandamd/playanywhere-releases/releases/download/v2.9.7/PlayANYWHERE.ipa",
+          "size": 17412570,
           "minOSVersion": "17.0"
         }
       ],
