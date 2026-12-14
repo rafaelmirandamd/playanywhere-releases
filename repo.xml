@@ -1,25 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plugins>
-<cachechk>202612141826</cachechk>
+<cachechk>202612141833</cachechk>
 <item>
     <name>PlayANYWHERE</name>
     <internalName>PlayANYWHERE</internalName>
-    <changeLog><![CDATA[- APK: ao baixar, confere o codec do aparelho: tem -> original; nao tem -> avisa e pergunta se converte
-- APK: diagnostico dos decodificadores de video (Ajustes) e motivo do hardware nao decodificar o arquivo (detalhes)
-- Teste real (opcional) de busca e download no SubDL e no SubSource, com as chaves por variavel de ambiente]]></changeLog>
+    <changeLog><![CDATA[- APK: "tem o codec" passa a contar tambem os decodificadores de software do sistema]]></changeLog>
     <category>PlayANYWHERE</category>
     <type>Multimedia</type>
     <icon80>https://raw.githubusercontent.com/rafaelmirandamd/playanywhere-releases/main/icons/PlayANYWHERE_80.gif</icon80>
     <icon100>https://raw.githubusercontent.com/rafaelmirandamd/playanywhere-releases/main/icons/PlayANYWHERE_80.gif</icon100>
     <description><![CDATA[Servidor de midia pessoal: filmes e series, com Sonarr e Bazarr.]]></description>
     <fwVersion>5.0.0</fwVersion>
-    <version>2.9.13</version>
+    <version>2.9.14</version>
     <platform>
         <platformID>TS-NASX86</platformID>
-        <location>https://github.com/rafaelmirandamd/playanywhere-releases/releases/download/v2.9.13/PlayANYWHERE_2.9.13_x86_64.qpkg</location>
+        <location>https://github.com/rafaelmirandamd/playanywhere-releases/releases/download/v2.9.14/PlayANYWHERE_2.9.14_x86_64.qpkg</location>
         <signature></signature>
     </platform>
-    <publishedDate>2026-12-14 18:26:06</publishedDate>
+    <publishedDate>2026-12-14 18:33:38</publishedDate>
     <maintainer>PlayANYWHERE</maintainer>
     <developer>PlayANYWHERE</developer>
     <language>Portuguese</language>
