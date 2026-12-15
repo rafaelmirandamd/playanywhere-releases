@@ -16,11 +16,11 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "2.9.14",
-          "buildVersion": "29954733",
+          "version": "2.9.15",
+          "buildVersion": "29954933",
           "date": "2026-12-14",
-          "localizedDescription": "- APK: \"tem o codec\" passa a contar tambem os decodificadores de software do sistema",
-          "downloadURL": "https://github.com/rafaelmirandamd/playanywhere-releases/releases/download/v2.9.14/PlayANYWHERE.ipa",
+          "localizedDescription": "- Servidor se atualiza sozinho pelo repositorio do App Center (sem depender do cache por idioma do QTS)",
+          "downloadURL": "https://github.com/rafaelmirandamd/playanywhere-releases/releases/download/v2.9.15/PlayANYWHERE.ipa",
           "size": 17412573,
           "minOSVersion": "17.0"
         }
