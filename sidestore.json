@@ -1,7 +1,7 @@
 {
   "name": "PlayANYWHERE",
   "identifier": "com.playanywhere.source",
-  "subtitle": "Seus filmes e sÃ©ries, em qualquer lugar.",
+  "subtitle": "Seus filmes e séries, em qualquer lugar.",
   "iconURL": "https://raw.githubusercontent.com/rafaelmirandamd/playanywhere-releases/main/icons/ios-512.png",
   "tintColor": "#F0B020",
   "apps": [
@@ -10,18 +10,18 @@
       "bundleIdentifier": "com.playanywhere.ios",
       "developerName": "PlayANYWHERE",
       "subtitle": "Assista online ou baixe para ver sem internet.",
-      "localizedDescription": "App do servidor de mÃ­dia PlayANYWHERE: filmes e sÃ©ries da sua casa, com downloads para assistir offline.",
+      "localizedDescription": "App do servidor de mídia PlayANYWHERE: filmes e séries da sua casa, com downloads para assistir offline.",
       "iconURL": "https://raw.githubusercontent.com/rafaelmirandamd/playanywhere-releases/main/icons/ios-512.png",
       "tintColor": "#F0B020",
       "category": "entertainment",
       "versions": [
         {
-          "version": "2.9.15",
-          "buildVersion": "29954933",
-          "date": "2026-12-14",
-          "localizedDescription": "- Servidor se atualiza sozinho pelo repositorio do App Center (sem depender do cache por idioma do QTS)",
-          "downloadURL": "https://github.com/rafaelmirandamd/playanywhere-releases/releases/download/v2.9.15/PlayANYWHERE.ipa",
-          "size": 17412573,
+          "version": "2.9.16",
+          "buildVersion": "29960506",
+          "date": "2026-12-18",
+          "localizedDescription": "- Apagar do servidor pelo app do iPhone (admin): ao remover um download ou pela tela de detalhes; o original vai para a lixeira do servidor\n- Sem internet: pular abertura/créditos, próximo episódio já baixado e \"Continuar assistindo\"\n- Legenda: arraste para cima/baixo na metade de baixo da tela para mudar a altura\n- Conversão pedida \"agora\" passa na frente de um pedido \"de madrugada\" do mesmo arquivo\n- App Android continua o 2.9.15 (as mudanças do Android saem na próxima versão)",
+          "downloadURL": "https://github.com/rafaelmirandamd/playanywhere-releases/releases/download/v2.9.16/PlayANYWHERE.ipa",
+          "size": 17410888,
           "minOSVersion": "17.0"
         }
       ],
