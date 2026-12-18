@@ -1,7 +1,7 @@
 {
   "name": "PlayANYWHERE",
   "identifier": "com.playanywhere.source",
-  "subtitle": "Seus filmes e sÈries, em qualquer lugar.",
+  "subtitle": "Seus filmes e s√©ries, em qualquer lugar.",
   "iconURL": "https://raw.githubusercontent.com/rafaelmirandamd/playanywhere-releases/main/icons/ios-512.png",
   "tintColor": "#F0B020",
   "apps": [
@@ -10,7 +10,7 @@
       "bundleIdentifier": "com.playanywhere.ios",
       "developerName": "PlayANYWHERE",
       "subtitle": "Assista online ou baixe para ver sem internet.",
-      "localizedDescription": "App do servidor de mÌdia PlayANYWHERE: filmes e sÈries da sua casa, com downloads para assistir offline.",
+      "localizedDescription": "App do servidor de m√≠dia PlayANYWHERE: filmes e s√©ries da sua casa, com downloads para assistir offline.",
       "iconURL": "https://raw.githubusercontent.com/rafaelmirandamd/playanywhere-releases/main/icons/ios-512.png",
       "tintColor": "#F0B020",
       "category": "entertainment",
@@ -19,7 +19,7 @@
           "version": "2.9.16",
           "buildVersion": "29960506",
           "date": "2026-12-18",
-          "localizedDescription": "- Apagar do servidor pelo app do iPhone (admin): ao remover um download ou pela tela de detalhes; o original vai para a lixeira do servidor\n- Sem internet: pular abertura/crÈditos, prÛximo episÛdio j· baixado e \"Continuar assistindo\"\n- Legenda: arraste para cima/baixo na metade de baixo da tela para mudar a altura\n- Convers„o pedida \"agora\" passa na frente de um pedido \"de madrugada\" do mesmo arquivo\n- App Android continua o 2.9.15 (as mudanÁas do Android saem na prÛxima vers„o)",
+          "localizedDescription": "- Apagar do servidor pelo app do iPhone (admin): ao remover um download ou pela tela de detalhes; o original vai para a lixeira do servidor\n- Sem internet: pular abertura/cr√©ditos, pr√≥ximo epis√≥dio j√° baixado e \"Continuar assistindo\"\n- Legenda: arraste para cima/baixo na metade de baixo da tela para mudar a altura\n- Convers√£o pedida \"agora\" passa na frente de um pedido \"de madrugada\" do mesmo arquivo\n- App Android continua o 2.9.15 (as mudan√ßas do Android saem na pr√≥xima vers√£o)",
           "downloadURL": "https://github.com/rafaelmirandamd/playanywhere-releases/releases/download/v2.9.16/PlayANYWHERE.ipa",
           "size": 17410888,
           "minOSVersion": "17.0"
