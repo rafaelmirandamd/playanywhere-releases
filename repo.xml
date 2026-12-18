@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plugins>
-<cachechk>202612181911</cachechk>
+<cachechk>202612181915</cachechk>
 <item>
     <name>PlayANYWHERE</name>
     <internalName>PlayANYWHERE</internalName>
     <changeLog><![CDATA[- Apagar do servidor pelo app do iPhone (admin): ao remover um download ou pela tela de detalhes; o original vai para a lixeira do servidor
-- Sem internet: pular abertura/créditos, próximo episódio já baixado e "Continuar assistindo"
+- Sem internet: pular abertura/crÃ©ditos, prÃ³ximo episÃ³dio jÃ¡ baixado e "Continuar assistindo"
 - Legenda: arraste para cima/baixo na metade de baixo da tela para mudar a altura
-- Conversão pedida "agora" passa na frente de um pedido "de madrugada" do mesmo arquivo
-- App Android continua o 2.9.15 (as mudanças do Android saem na próxima versão)]]></changeLog>
+- ConversÃ£o pedida "agora" passa na frente de um pedido "de madrugada" do mesmo arquivo
+- App Android continua o 2.9.15 (as mudanÃ§as do Android saem na prÃ³xima versÃ£o)]]></changeLog>
     <category>PlayANYWHERE</category>
     <type>Multimedia</type>
     <icon80>https://raw.githubusercontent.com/rafaelmirandamd/playanywhere-releases/main/icons/PlayANYWHERE_80.gif</icon80>
@@ -21,7 +21,7 @@
         <location>https://github.com/rafaelmirandamd/playanywhere-releases/releases/download/v2.9.16/PlayANYWHERE_2.9.16_x86_64.qpkg</location>
         <signature></signature>
     </platform>
-    <publishedDate>2026-12-18 19:11:15</publishedDate>
+    <publishedDate>2026-12-18 19:15:47</publishedDate>
     <maintainer>PlayANYWHERE</maintainer>
     <developer>PlayANYWHERE</developer>
     <language>Portuguese</language>
