@@ -1,27 +1,33 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plugins>
-<cachechk>202612181915</cachechk>
+<cachechk>202612221813</cachechk>
 <item>
     <name>PlayANYWHERE</name>
     <internalName>PlayANYWHERE</internalName>
-    <changeLog><![CDATA[- Apagar do servidor pelo app do iPhone (admin): ao remover um download ou pela tela de detalhes; o original vai para a lixeira do servidor
-- Sem internet: pular abertura/créditos, próximo episódio já baixado e "Continuar assistindo"
-- Legenda: arraste para cima/baixo na metade de baixo da tela para mudar a altura
-- Conversão pedida "agora" passa na frente de um pedido "de madrugada" do mesmo arquivo
-- App Android continua o 2.9.15 (as mudanças do Android saem na próxima versão)]]></changeLog>
+    <changeLog><![CDATA[- Versao 2.9.17
+- Sem root, revisao da rodada 5: trava resiste a relogio que voltou; CI confere o trap no busybox
+- Sem root, rodada 5: trava da atualizacao, supervisor de origem e versao reconferida
+- CI: confere pasta vazia com find (ls -A de varias pastas imprime os nomes)
+- Sem root, rodada 4: revisao de seguranca (assinatura com versao, root longe dos arquivos do servidor)
+- Chave de teste em testdata/test-key.txt (o .gitignore ignora *.key, de proposito)
+- Atualizacao automatica de volta, assinada e instalada pelo supervisor (root)
+- Sem root, rodada 2: supervisor nunca mexe em arquivos do usuario do servidor
+- CI: confere o -user no playanywhere.sh da arvore (o check-qpkg.py so le o formato do qbuild do Mac)
+- Servidor sem root: troca para o usuario playanywhere ao iniciar
+- repo.xml e sidestore.json sempre em UTF-8 (no Windows saiam em cp1252 e o App Center recusava)]]></changeLog>
     <category>PlayANYWHERE</category>
     <type>Multimedia</type>
     <icon80>https://raw.githubusercontent.com/rafaelmirandamd/playanywhere-releases/main/icons/PlayANYWHERE_80.gif</icon80>
     <icon100>https://raw.githubusercontent.com/rafaelmirandamd/playanywhere-releases/main/icons/PlayANYWHERE_80.gif</icon100>
     <description><![CDATA[Servidor de midia pessoal: filmes e series, com Sonarr e Bazarr.]]></description>
     <fwVersion>5.0.0</fwVersion>
-    <version>2.9.16</version>
+    <version>2.9.17</version>
     <platform>
         <platformID>TS-NASX86</platformID>
-        <location>https://github.com/rafaelmirandamd/playanywhere-releases/releases/download/v2.9.16/PlayANYWHERE_2.9.16_x86_64.qpkg</location>
+        <location>https://github.com/rafaelmirandamd/playanywhere-releases/releases/download/v2.9.17/PlayANYWHERE_2.9.17_x86_64.qpkg</location>
         <signature></signature>
     </platform>
-    <publishedDate>2026-12-18 19:15:47</publishedDate>
+    <publishedDate>2026-12-22 18:13:18</publishedDate>
     <maintainer>PlayANYWHERE</maintainer>
     <developer>PlayANYWHERE</developer>
     <language>Portuguese</language>
