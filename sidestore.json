@@ -16,11 +16,11 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "2.9.16",
-          "buildVersion": "29960506",
-          "date": "2026-12-18",
-          "localizedDescription": "- Apagar do servidor pelo app do iPhone (admin): ao remover um download ou pela tela de detalhes; o original vai para a lixeira do servidor\n- Sem internet: pular abertura/créditos, próximo episódio já baixado e \"Continuar assistindo\"\n- Legenda: arraste para cima/baixo na metade de baixo da tela para mudar a altura\n- Conversão pedida \"agora\" passa na frente de um pedido \"de madrugada\" do mesmo arquivo\n- App Android continua o 2.9.15 (as mudanças do Android saem na próxima versão)",
-          "downloadURL": "https://github.com/rafaelmirandamd/playanywhere-releases/releases/download/v2.9.16/PlayANYWHERE.ipa",
+          "version": "2.9.17",
+          "buildVersion": "29966166",
+          "date": "2026-12-22",
+          "localizedDescription": "- Versao 2.9.17\n- Sem root, revisao da rodada 5: trava resiste a relogio que voltou; CI confere o trap no busybox\n- Sem root, rodada 5: trava da atualizacao, supervisor de origem e versao reconferida\n- CI: confere pasta vazia com find (ls -A de varias pastas imprime os nomes)\n- Sem root, rodada 4: revisao de seguranca (assinatura com versao, root longe dos arquivos do servidor)\n- Chave de teste em testdata/test-key.txt (o .gitignore ignora *.key, de proposito)\n- Atualizacao automatica de volta, assinada e instalada pelo supervisor (root)\n- Sem root, rodada 2: supervisor nunca mexe em arquivos do usuario do servidor\n- CI: confere o -user no playanywhere.sh da arvore (o check-qpkg.py so le o formato do qbuild do Mac)\n- Servidor sem root: troca para o usuario playanywhere ao iniciar\n- repo.xml e sidestore.json sempre em UTF-8 (no Windows saiam em cp1252 e o App Center recusava)",
+          "downloadURL": "https://github.com/rafaelmirandamd/playanywhere-releases/releases/download/v2.9.17/PlayANYWHERE.ipa",
           "size": 17410888,
           "minOSVersion": "17.0"
         }
