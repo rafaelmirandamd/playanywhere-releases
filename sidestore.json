@@ -16,12 +16,12 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "2.9.21",
-          "buildVersion": "29967975",
-          "date": "2026-12-23",
-          "localizedDescription": "- Atualizacao do NAS: avisa quando o pedido e cedo demais e confere a versao instalada",
-          "downloadURL": "https://github.com/rafaelmirandamd/playanywhere-releases/releases/download/v2.9.21/PlayANYWHERE.ipa",
-          "size": 17431024,
+          "version": "2.9.22",
+          "buildVersion": "29968925",
+          "date": "2026-12-24",
+          "localizedDescription": "- Web: importar cortes de censura do VideoSkip (.skp) e ajustar todos os tempos",
+          "downloadURL": "https://github.com/rafaelmirandamd/playanywhere-releases/releases/download/v2.9.22/PlayANYWHERE.ipa",
+          "size": 17431023,
           "minOSVersion": "17.0"
         }
       ],
