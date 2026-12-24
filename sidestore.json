@@ -16,12 +16,12 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "2.9.19",
-          "buildVersion": "29967903",
+          "version": "2.9.20",
+          "buildVersion": "29967913",
           "date": "2026-12-23",
-          "localizedDescription": "- Player web: erro no meio do video retoma do ponto em vez de desistir\n- Downloads e continuar assistindo por perfil nos apps\n- Censura nos apps: Android, iPhone e TV pulam os cortes; botao de fechar do iPhone",
-          "downloadURL": "https://github.com/rafaelmirandamd/playanywhere-releases/releases/download/v2.9.19/PlayANYWHERE.ipa",
-          "size": 17431023,
+          "localizedDescription": "- Web: botao para tirar um video do Continuar assistindo do perfil",
+          "downloadURL": "https://github.com/rafaelmirandamd/playanywhere-releases/releases/download/v2.9.20/PlayANYWHERE.ipa",
+          "size": 17431024,
           "minOSVersion": "17.0"
         }
       ],
