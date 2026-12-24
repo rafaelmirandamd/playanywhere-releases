@@ -16,11 +16,11 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "2.9.20",
-          "buildVersion": "29967913",
+          "version": "2.9.21",
+          "buildVersion": "29967975",
           "date": "2026-12-23",
-          "localizedDescription": "- Web: botao para tirar um video do Continuar assistindo do perfil",
-          "downloadURL": "https://github.com/rafaelmirandamd/playanywhere-releases/releases/download/v2.9.20/PlayANYWHERE.ipa",
+          "localizedDescription": "- Atualizacao do NAS: avisa quando o pedido e cedo demais e confere a versao instalada",
+          "downloadURL": "https://github.com/rafaelmirandamd/playanywhere-releases/releases/download/v2.9.21/PlayANYWHERE.ipa",
           "size": 17431024,
           "minOSVersion": "17.0"
         }
