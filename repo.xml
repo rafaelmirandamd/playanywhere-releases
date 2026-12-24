@@ -1,23 +1,25 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plugins>
-<cachechk>202612231913</cachechk>
+<cachechk>202612232202</cachechk>
 <item>
     <name>PlayANYWHERE</name>
     <internalName>PlayANYWHERE</internalName>
-    <changeLog><![CDATA[- Censura, etapa web: cortes por filme que perfis de menores de 18 anos pulam]]></changeLog>
+    <changeLog><![CDATA[- Player web: erro no meio do video retoma do ponto em vez de desistir
+- Downloads e continuar assistindo por perfil nos apps
+- Censura nos apps: Android, iPhone e TV pulam os cortes; botao de fechar do iPhone]]></changeLog>
     <category>PlayANYWHERE</category>
     <type>Multimedia</type>
     <icon80>https://raw.githubusercontent.com/rafaelmirandamd/playanywhere-releases/main/icons/PlayANYWHERE_80.gif</icon80>
     <icon100>https://raw.githubusercontent.com/rafaelmirandamd/playanywhere-releases/main/icons/PlayANYWHERE_80.gif</icon100>
     <description><![CDATA[Servidor de midia pessoal: filmes e series, com Sonarr e Bazarr.]]></description>
     <fwVersion>5.0.0</fwVersion>
-    <version>2.9.18</version>
+    <version>2.9.19</version>
     <platform>
         <platformID>TS-NASX86</platformID>
-        <location>https://github.com/rafaelmirandamd/playanywhere-releases/releases/download/v2.9.18/PlayANYWHERE_2.9.18_x86_64.qpkg</location>
+        <location>https://github.com/rafaelmirandamd/playanywhere-releases/releases/download/v2.9.19/PlayANYWHERE_2.9.19_x86_64.qpkg</location>
         <signature></signature>
     </platform>
-    <publishedDate>2026-12-23 19:13:05</publishedDate>
+    <publishedDate>2026-12-23 22:02:46</publishedDate>
     <maintainer>PlayANYWHERE</maintainer>
     <developer>PlayANYWHERE</developer>
     <language>Portuguese</language>
