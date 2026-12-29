@@ -1,25 +1,24 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plugins>
-<cachechk>202612282145</cachechk>
+<cachechk>202612282230</cachechk>
 <item>
     <name>PlayANYWHERE</name>
     <internalName>PlayANYWHERE</internalName>
-    <changeLog><![CDATA[- Corrige o erro "database is locked" que se repetia no log enquanto a coleção era analisada; o servidor também trabalha menos à toa no NAS
-- Tarefas não ficam mais presas como "em execução" quando o banco está ocupado
-- Novo botão "Baixar log completo" em Configurações → Sistema, com as chaves de API escondidas]]></changeLog>
+    <changeLog><![CDATA[- Player web: vídeos com áudio AC3 e outros formatos que precisam de conversão voltam a tocar no Chrome
+- Player web: pular para outro ponto do vídeo não interrompe mais a reprodução]]></changeLog>
     <category>PlayANYWHERE</category>
     <type>Multimedia</type>
     <icon80>https://raw.githubusercontent.com/rafaelmirandamd/playanywhere-releases/main/icons/PlayANYWHERE_80.gif</icon80>
     <icon100>https://raw.githubusercontent.com/rafaelmirandamd/playanywhere-releases/main/icons/PlayANYWHERE_80.gif</icon100>
     <description><![CDATA[Servidor de midia pessoal: filmes e series, com Sonarr e Bazarr.]]></description>
     <fwVersion>5.0.0</fwVersion>
-    <version>2.9.26</version>
+    <version>2.9.27</version>
     <platform>
         <platformID>TS-NASX86</platformID>
-        <location>https://github.com/rafaelmirandamd/playanywhere-releases/releases/download/v2.9.26/PlayANYWHERE_2.9.26_x86_64.qpkg</location>
+        <location>https://github.com/rafaelmirandamd/playanywhere-releases/releases/download/v2.9.27/PlayANYWHERE_2.9.27_x86_64.qpkg</location>
         <signature></signature>
     </platform>
-    <publishedDate>2026-12-28 21:45:24</publishedDate>
+    <publishedDate>2026-12-28 22:30:47</publishedDate>
     <maintainer>PlayANYWHERE</maintainer>
     <developer>PlayANYWHERE</developer>
     <language>Portuguese</language>
