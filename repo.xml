@@ -1,26 +1,25 @@
 <?xml version="1.0" encoding="utf-8"?>
 <plugins>
-<cachechk>202612281936</cachechk>
+<cachechk>202612282145</cachechk>
 <item>
     <name>PlayANYWHERE</name>
     <internalName>PlayANYWHERE</internalName>
-    <changeLog><![CDATA[- "Pular abertura" não corta mais a cena antes da abertura, mesmo quando o arquivo marca tudo como "Intro", e acha aberturas que só começam depois de vários minutos
-- "Pular créditos" começa no lugar certo e aparece em mais episódios: agora a imagem também é analisada
-- "Pular resumo" aparece em mais episódios, e a vinheta da série não é mais confundida com resumo
-- Os episódios são reanalisados aos poucos, em segundo plano, depois da atualização]]></changeLog>
+    <changeLog><![CDATA[- Corrige o erro "database is locked" que se repetia no log enquanto a coleção era analisada; o servidor também trabalha menos à toa no NAS
+- Tarefas não ficam mais presas como "em execução" quando o banco está ocupado
+- Novo botão "Baixar log completo" em Configurações → Sistema, com as chaves de API escondidas]]></changeLog>
     <category>PlayANYWHERE</category>
     <type>Multimedia</type>
     <icon80>https://raw.githubusercontent.com/rafaelmirandamd/playanywhere-releases/main/icons/PlayANYWHERE_80.gif</icon80>
     <icon100>https://raw.githubusercontent.com/rafaelmirandamd/playanywhere-releases/main/icons/PlayANYWHERE_80.gif</icon100>
     <description><![CDATA[Servidor de midia pessoal: filmes e series, com Sonarr e Bazarr.]]></description>
     <fwVersion>5.0.0</fwVersion>
-    <version>2.9.25</version>
+    <version>2.9.26</version>
     <platform>
         <platformID>TS-NASX86</platformID>
-        <location>https://github.com/rafaelmirandamd/playanywhere-releases/releases/download/v2.9.25/PlayANYWHERE_2.9.25_x86_64.qpkg</location>
+        <location>https://github.com/rafaelmirandamd/playanywhere-releases/releases/download/v2.9.26/PlayANYWHERE_2.9.26_x86_64.qpkg</location>
         <signature></signature>
     </platform>
-    <publishedDate>2026-12-28 19:36:33</publishedDate>
+    <publishedDate>2026-12-28 21:45:24</publishedDate>
     <maintainer>PlayANYWHERE</maintainer>
     <developer>PlayANYWHERE</developer>
     <language>Portuguese</language>
